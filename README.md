@@ -60,7 +60,7 @@ Before you get started, follow these requirements
 
 - Download or clone the repository
 - Move the project to the selected directory
-- Find the database [class-manager-desktop/database/classmanager.sql](./database/classmanager.sqls)
+- Find the database [class-manager-desktop/database/classmanager.sql](./database/classmanager.sql)
 - Create and connect to the SQL Database
 - Open project with NetBeans
 - Find the required library and download them:
